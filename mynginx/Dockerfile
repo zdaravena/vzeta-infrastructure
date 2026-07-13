@@ -1,4 +1,4 @@
 FROM nginx:alpine
-# Reemplazar la configuración por defecto de NGINX con nuestro Proxy Inverso
-COPY nginx.conf /etc/nginx/nginx.conf
+# Copiamos nuestro host virtual en la carpeta de configuraciones secundarias de Nginx
+COPY default.conf /etc/nginx/conf.d/default.conf
 EXPOSE 80
